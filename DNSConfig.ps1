@@ -85,7 +85,7 @@ function Write-SectionHeader {
 }
 
 function Write-AppHeader {
-    Write-Host "  DNSConfig v26.09.2 $($script:SYM_BULLET) by Sabourifar"
+    Write-Host "  DNSConfig v26.12 $($script:SYM_BULLET) by Sabourifar"
     Write-Host ''
 }
 
@@ -95,7 +95,7 @@ function Write-LeaderValue {
 }
 
 function Write-MenuRow {
-    param([string]$Key, [string]$Text, [int]$Width = 0)
+    param([string]$Key, [string]$Text, [int]$Width = 5)
     $w = [Math]::Max($Width, $Key.Length)
     Write-Host ("    " + $Key.PadRight($w) + '   ' + $Text)
 }
